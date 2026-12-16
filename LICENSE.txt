@@ -1,0 +1,80 @@
+Sawti Software License
+
+Copyright (c) 2026 Sawti. All rights reserved.
+
+Sawti is proprietary software.
+
+This license covers the original Sawti software and documentation.
+
+The copyright holders reserve all rights that this license does not
+expressly grant.
+
+During setup, choose Y to accept this license or N to stop.
+If you do not agree to these terms, do not install or use Sawti.
+
+What you may do
+
+You may download, install and run Sawti free of charge on devices you
+own or control.
+
+You may keep private backup copies, change settings, load your own
+presets and use the features provided by the app.
+
+You may share a link to the official Sawti download page.
+
+What requires written permission
+
+Unless you have prior written permission from the copyright holders,
+you may not do any of the following with all or any part of Sawti:
+
+1. Modify or patch the software, or create a derivative version
+
+2. Redistribute the software, even for free
+
+   This includes sending copies to others, uploading them to a mirror
+   or repackaging them with another product
+
+   This applies to both original and modified copies
+
+3. Sell or resell copies of the software, either on their own or as
+   part of a bundle
+
+4. Reverse engineer, decompile, disassemble or attempt to derive the
+   source code of the software, except to the extent permitted by
+   applicable law
+
+Lawful use and responsibility
+
+You must use Sawti lawfully. You are responsible for how you use the
+software and for the audio you create, transmit or share. Do not use
+Sawti for fraud, unlawful impersonation, harassment or any other
+illegal activity.
+
+Warranty and liability
+
+Sawti is provided "as is", without warranty of any kind, express or
+implied, including but not limited to implied warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+
+To the maximum extent permitted by applicable law, Sawti's developers
+and copyright holders are not liable for any claims, losses, damages
+or data loss arising from the use, inability to use or unlawful use of
+Sawti. This does not exclude or limit any liability that the law does
+not allow them to exclude or limit.
+
+Scope and exceptions
+
+The restrictions on modifying, redistributing, selling and reverse
+engineering Sawti apply to the software and documentation.
+
+They do not apply to your own audio.
+The lawful use requirements above still apply.
+
+Third-party software, models and sounds remain subject to their own
+terms.
+
+This license does not change any rights or obligations under those
+terms or grant rights that belong to others.
+
+Nothing in this license limits rights that applicable law does not
+allow a license to restrict.

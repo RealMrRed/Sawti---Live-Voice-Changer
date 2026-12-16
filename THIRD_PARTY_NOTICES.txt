@@ -1,0 +1,63 @@
+Sawti — Third-Party Software, Model, and Asset Notices
+
+Sawti includes or uses third-party open-source software, pretrained models,
+audio drivers, and media assets. Each item below remains subject to its own
+license terms.
+
+------------------------------------------------------------------------
+1. AP-BWE (48 kHz Speech Bandwidth Extension / Upscaler)
+------------------------------------------------------------------------
+Project:   AP-BWE (Towards High-Quality and Efficient Speech Bandwidth
+           Extension with Parallel Amplitude and Phase Prediction)
+Copyright: Copyright (c) 2023 Ye-Xin Lu
+Source:    https://github.com/yxlu-0102/AP-BWE
+License:   MIT License (applies to both code and g_24kto48k weights)
+
+------------------------------------------------------------------------
+2. Pretrained Speech & Pitch Models
+------------------------------------------------------------------------
+- ContentVec (MIT License)
+  https://github.com/auspicious3000/contentvec
+- RMVPE — Robust Model for Vocal Pitch Estimation (MIT License)
+  https://github.com/xavriley/RMVPE
+- FCPE — Fast Context-based Pitch Estimation (MIT License)
+  https://github.com/CNChTu/FCPE
+- RVC / VITS inference architecture components (MIT License)
+
+------------------------------------------------------------------------
+3. VB-CABLE Virtual Audio Device (Bundled Unmodified in sawti/vbcable/)
+------------------------------------------------------------------------
+Author:  Vincent Burel / VB-Audio Software
+Origin:  https://www.vb-cable.com
+License: VB-CABLE Donationware End-User License (see sawti/vbcable/readme.txt)
+         VB-CABLE is donationware; all contributions are welcome at
+         https://www.vb-cable.com.
+
+------------------------------------------------------------------------
+4. Python 3.12 Embeddable Runtime & Tcl/Tk
+------------------------------------------------------------------------
+Project: Python 3.12 & Tkinter / Tcl/Tk
+Source:  https://www.python.org
+License: Python Software Foundation License Version 2 (see runtime/LICENSE.txt)
+         and Tcl/Tk License.
+
+------------------------------------------------------------------------
+MIT License (applies to MIT-licensed components listed above)
+------------------------------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
