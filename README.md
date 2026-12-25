@@ -1,5 +1,7 @@
 # Sawti
 
+Telegram: t.me/sawtiai
+
 Real-time AI voice conversion for live calls and audio recordings running locally on your computer
 
 Built for clear natural speech and low latency — load your own RVC v2 `.pth` voice models and save up to 6 presets for instant switching
