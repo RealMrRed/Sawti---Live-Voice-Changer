@@ -1,6 +1,6 @@
 # Sawti
 
-Telegram: t.me/sawtiai
+Telegram: https://t.me/sawtiai
 
 Real-time AI voice conversion for live calls and audio recordings running locally on your computer
 
