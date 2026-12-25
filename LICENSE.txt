@@ -7,7 +7,7 @@ Sawti is proprietary software
 This license covers the original Sawti software and documentation
 
 The copyright holders reserve all rights that this license does not
-expressly grant.
+expressly grant
 
 During setup, choose Y to accept this license or N to stop
 If you do not agree to these terms, do not install or use Sawti
@@ -48,7 +48,7 @@ Lawful use and responsibility
 You must use Sawti lawfully. You are responsible for how you use the
 software and for the audio you create, transmit or share. Do not use
 Sawti for fraud, unlawful impersonation, harassment or any other
-illegal activity.
+illegal activity
 
 Warranty and liability
 
@@ -65,10 +65,10 @@ not allow them to exclude or limit
 Scope and exceptions
 
 The restrictions on modifying, redistributing, selling and reverse
-engineering Sawti apply to the software and documentation.
+engineering Sawti apply to the software and documentation
 
 They do not apply to your own audio.
-The lawful use requirements above still apply.
+The lawful use requirements above still apply
 
 Third-party software, models and sounds remain subject to their own
 terms.
